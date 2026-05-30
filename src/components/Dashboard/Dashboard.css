@@ -1,0 +1,65 @@
+.portfolio-container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.portfolio-header {
+  margin-bottom: 24px;
+}
+
+.portfolio-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.card-heading {
+  font-size: 14px;
+  margin-bottom: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.balance-card, .allocation-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.balance-value {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.pnl-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.pnl-value {
+  font-weight: 500;
+}
+
+.chart-container {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+}
+
+/* Custom Tooltip styling */
+.recharts-tooltip-wrapper {
+  outline: none;
+}
